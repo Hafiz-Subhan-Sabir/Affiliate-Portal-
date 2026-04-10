@@ -1,0 +1,25 @@
+node_modules/
+.next/
+out/
+coverage/
+dist/
+
+# Env files (keep templates only)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
